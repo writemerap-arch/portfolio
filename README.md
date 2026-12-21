@@ -4,7 +4,7 @@ A single-page portfolio showing five concept websites: Happy's, Jharoka, Don of 
 
 It is plain HTML, CSS and a little vanilla JavaScript. No build step, no dependencies.
 
-**Live site:** https://abdullahkhanlodhi.github.io/portfolio/
+**Live site:** https://writemerap-arch.github.io/portfolio/
 
 ## Run it locally
 
