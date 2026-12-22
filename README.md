@@ -1,6 +1,6 @@
 # Abdullah Khan, web design portfolio
 
-One page, five concept websites: Happy's, Jharoka, Don of Burgers, Mehrab and Sitara. Each project gets its own colour, typeface and layout, and one piece of the real site you can play with.
+One page, five concept websites: Jharoka, Don of Burgers, Mehrab, Sitara and Happy's. Each project gets its own colour, typeface and layout, and one piece of the real site you can play with.
 
 Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies.
 
