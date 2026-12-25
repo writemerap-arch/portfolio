@@ -1,6 +1,6 @@
 # Abdullah Khan, web design portfolio
 
-One page, five concept websites: Jharoka, Don of Burgers, Mehrab, Sitara and Happy's. Each project gets its own colour, typeface and layout, and one piece of the real site you can play with.
+One page, five concept websites: Jharoka, Doctor of Burgers, Mehrab, Sitara and Randy's. Each project gets its own colour, typeface and layout, and one piece of the real site you can play with.
 
 Plain HTML, CSS and vanilla JavaScript. No build step, no dependencies.
 
@@ -18,7 +18,7 @@ Then open http://localhost:8000.
 
 - `index.html` holds everything: copy, styles and script.
 - `assets/film/` has the short films in the opening bars, recorded from the live sites, with a first frame for each.
-- `assets/seq/` has the playable pieces: four polaroids for Happy's, and still frames for the others.
+- `assets/seq/` has the playable pieces, as numbered still frames.
 - `assets/img/` has three screenshots per project and one phone screenshot (`<project>-phone.webp`).
 - `assets/fonts/` has the self-hosted fonts, cut down to the letters used. All are open licence (SIL OFL or Apache).
 - `assets/og.jpg` is the link preview image.

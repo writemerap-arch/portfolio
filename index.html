@@ -19,15 +19,15 @@
 <meta name="twitter:title" content="Web design portfolio | Abdullah Khan">
 <meta name="twitter:image" content="https://writemerap-arch.github.io/portfolio/assets/og.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Abdullah Khan, web design portfolio","url":"https://writemerap-arch.github.io/portfolio/","author":{"@type":"Person","name":"Abdullah Khan","url":"https://github.com/writemerap-arch"}}</script>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%239c3f27' d='M0 0h6v30H0z'/%3E%3Cpath fill='%2317130f' d='M6 0h6v30H6z'/%3E%3Cpath fill='%2393adce' d='M12 0h6v30h-6z'/%3E%3Cpath fill='%2307301f' d='M18 0h6v30h-6z'/%3E%3Cpath fill='%23fcd403' d='M24 0h6v30h-6z'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath fill='%239c3f27' d='M0 0h6v30H0z'/%3E%3Cpath fill='%2317130f' d='M6 0h6v30H6z'/%3E%3Cpath fill='%2393adce' d='M12 0h6v30h-6z'/%3E%3Cpath fill='%2307301f' d='M18 0h6v30h-6z'/%3E%3Cpath fill='%23d81920' d='M24 0h6v30h-6z'/%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/jharoka.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/film/jharoka.webp" as="image">
 <style>
 @font-face{font-family:Archivo;src:url(assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:F-happys;src:url(assets/fonts/happys.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap}
+@font-face{font-family:F-randys;src:url(assets/fonts/randys.woff2) format("woff2");font-display:swap}
 @font-face{font-family:F-jharoka;src:url(assets/fonts/jharoka.woff2) format("woff2");font-display:swap}
-@font-face{font-family:F-don;src:url(assets/fonts/don.woff2) format("woff2");font-display:swap}
+@font-face{font-family:F-doctor;src:url(assets/fonts/doctor.woff2) format("woff2");font-display:swap}
 @font-face{font-family:F-mehrab;src:url(assets/fonts/mehrab.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:F-sitara;src:url(assets/fonts/sitara.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:F-urdu;src:url(assets/fonts/urdu.woff2) format("woff2");font-display:swap}
@@ -46,9 +46,9 @@ a{color:inherit}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* each project's own voice */
-.happys{--c:#fcd403;--on:#17120a;--f:italic 900 1em/1 F-happys,"Arial Black",sans-serif}
+.randys{--c:#d81920;--on:#fff;--f:400 1em/1 F-randys,Impact,"Arial Narrow",sans-serif}
 .jharoka{--c:#9c3f27;--on:#fbf1e2;--f:400 1em/1 F-jharoka,Georgia,serif}
-.don{--c:#17130f;--on:#f7ae1c;--f:400 1em/1 F-don,Rockwell,serif}
+.doctor{--c:#17130f;--on:#f7ae1c;--f:400 1em/1 F-doctor,Rockwell,serif}
 .mehrab{--c:#93adce;--on:#17130d;--f:500 1em/1 F-mehrab,Didot,serif}
 .sitara{--c:#07301f;--on:#8df0c1;--f:600 1em/1 F-sitara,Verdana,sans-serif}
 
@@ -70,7 +70,7 @@ h1 .a{display:block;font:680 calc(var(--w)*.0875)/1.05 Archivo,sans-serif;font-s
 h1 .b{display:block;position:relative;height:calc(var(--w)*.142);margin-top:calc(var(--w)*-.006)}
 h1 .b i{position:absolute;left:0;top:0;white-space:nowrap;font:var(--f);font-size:calc(var(--w)*var(--k));line-height:1.15;letter-spacing:0;opacity:0;transform:translateY(.16em);transition:opacity .22s,transform .5s var(--out)}
 h1 .b i.on{opacity:1;transform:none}
-h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h1 .sitara{--k:.0795}
+h1 .randys{--k:.122}h1 .jharoka{--k:.14}h1 .doctor{--k:.075}h1 .mehrab{--k:.1015}h1 .sitara{--k:.0795}
 .lede{font-size:1.0625rem;line-height:1.45;color:var(--soft);text-wrap:pretty;padding-bottom:.4em}
 .lede b{color:var(--ink);font-weight:600}
 .bars{flex:1;min-height:0;display:flex;position:relative}
@@ -125,19 +125,15 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
 .shots img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .shots p{font-size:1rem;line-height:1.4;padding-top:14px;max-width:30em;text-wrap:pretty}
 
-/* Happy's: a poster. Red wordmark, burger in front of it, polaroids taped below */
-.happys h2{position:absolute;left:50%;top:calc(var(--hdr) + 1vh);translate:-50% 0;font-size:min(20.2vw,58vh);color:#e31e24;letter-spacing:-.02em;white-space:nowrap;line-height:.86}
-.happys .stage{left:50%;translate:-50% 0;top:calc(var(--hdr) + 15svh);height:min(58svh,40vw);aspect-ratio:920/824}
-.pol{position:absolute;inset:0;transform:translate(calc(var(--tx,0)*1%),calc(var(--ty,0)*1%)) rotate(calc(var(--r,0)*1deg));will-change:transform;filter:drop-shadow(0 18px 22px #5a3d0066)}
-.pol:nth-child(1){--r:-5;z-index:4}.pol:nth-child(2){--r:4;--tx:5;--ty:3;z-index:3}.pol:nth-child(3){--r:-10;--tx:-6;--ty:5;z-index:2}.pol:nth-child(4){--r:11;--tx:9;--ty:7;z-index:1}
-.pol img{width:100%;height:100%;border-radius:6px}
-.pol::before{content:"";position:absolute;left:50%;top:-3.2%;width:25%;height:8%;background:#e31e24;translate:-50% 0;rotate:-3deg}
-.happys .lt{position:absolute;left:var(--gut);bottom:clamp(26px,5vh,56px);width:min(23vw,360px);display:grid;gap:14px;justify-items:start}
-.happys .dial{position:absolute;right:var(--gut);bottom:clamp(20px,4vh,46px);width:min(25vw,330px);--th:#e31e24}
-.happys .shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,48px);padding:clamp(30px,5vw,70px) var(--gut) clamp(64px,8vw,120px)}
-.happys .shots li{position:relative;background:#fffdf6;padding:14px 14px 20px;box-shadow:0 14px 34px -12px #6b4b0066;rotate:-2.2deg;transition:rotate .5s var(--out)}
-.happys .shots li:nth-child(2){rotate:1.4deg;margin-top:34px}.happys .shots li:nth-child(3){rotate:-.8deg;margin-top:-6px}.happys .shots li:hover{rotate:0deg}
-.happys .shots li::before{content:"";position:absolute;left:50%;top:-14px;width:108px;height:30px;background:#e31e24;translate:-50% 0;rotate:-3deg}
+/* Randy's: a red poster. White wordmark wall to wall, the burger comes apart in front of it */
+.randys .poster{color:#fff;background:radial-gradient(ellipse 46% 62% at 50% 54%,#f5333a,#d81920 78%)}
+.randys h2{position:absolute;left:50%;top:calc(var(--hdr) + 2svh);translate:-50% 0;font-size:min(32.2vw,53svh);color:#fff;letter-spacing:-.012em;white-space:nowrap;line-height:1.1}
+.randys .stage{left:50%;translate:-50% 0;top:calc(var(--hdr) - 1svh);height:calc(100% - var(--hdr) - 1svh);filter:drop-shadow(0 26px 26px #6d060a80)}
+.randys .lt{position:absolute;left:var(--gut);bottom:clamp(26px,5vh,56px);width:min(24vw,350px);display:grid;gap:14px;justify-items:start;--bt:#fcd403;--bi:#17120a}
+.randys .dial{position:absolute;right:var(--gut);bottom:clamp(20px,4vh,46px);width:min(24vw,330px);--th:#fcd403}
+.randys .shots{background:#0d0c0c;color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.2vw,34px);padding:clamp(40px,5vw,80px) var(--gut) clamp(56px,7vw,110px)}
+.randys .shots li:nth-child(2){margin-top:5vw}.randys .shots li:nth-child(3){margin-top:10vw}
+.randys .shots p{font:400 clamp(1.35rem,1.9vw,1.9rem)/1.18 F-randys,Impact,sans-serif;letter-spacing:.005em;color:#fcd403}
 
 /* Jharoka: the arch is the window */
 .jharoka .poster{display:grid;grid-template-columns:minmax(0,1fr) min(47vw,104svh);grid-template-rows:1fr auto;gap:22px clamp(16px,3vw,48px);--bt:#fbf1e2;--bi:#6f2814}
@@ -150,18 +146,18 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
 .jharoka .shots{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(14px,2vw,32px);padding:clamp(48px,7vw,110px) var(--gut) clamp(56px,7vw,110px);background:#f6ead7;color:#3a1a10;align-items:end}
 .jharoka .shots img{object-position:92% 50%;aspect-ratio:4/5;border-radius:50vw 50vw 0 0}.jharoka .shots li:last-child img{object-position:38% 50%}
 
-/* Don of Burgers: a case file on a dark table */
-.don .poster{color:#f4ead6}
-.don .poster::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#17130f 44%,#17130f00 66%),linear-gradient(0deg,#17130f 6%,#17130fb3 17%,#17130f00 34%);pointer-events:none}
-.don .stage{right:0;top:0;height:100%;width:min(54vw,100svh);z-index:0}.don .stage>*{object-fit:cover;object-position:0 50%}
-.don .lt{position:relative;z-index:2;height:100%;width:min(47vw,660px);display:flex;flex-direction:column;justify-content:space-evenly;gap:20px}
-.don h2{font-size:min(8.6vw,17.5vh);line-height:.92;color:#f7ae1c;letter-spacing:-.01em}.don h2 span{display:block;white-space:nowrap}
+/* Doctor of Burgers: a staff file on a dark table */
+.doctor .poster{color:#f4ead6}
+.doctor .poster::after{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(ellipse 40% 58% at 77% 54%,#6b4410,#17130f00);pointer-events:none}
+.doctor .stage{right:clamp(10px,3vw,60px);top:var(--hdr);height:calc(100% - var(--hdr) - clamp(96px,14vh,130px));z-index:1;filter:drop-shadow(0 30px 30px #0009)}
+.doctor .lt{position:relative;z-index:2;height:100%;width:min(47vw,660px);display:flex;flex-direction:column;justify-content:space-evenly;gap:20px}
+.doctor h2{font-size:min(8.1vw,17vh);line-height:.92;color:#f7ae1c;letter-spacing:-.01em}.doctor h2 span{display:block;white-space:nowrap}
 .file{position:relative;background:#efe3c8;color:#231a10;padding:26px 28px 28px;width:min(100%,470px);display:grid;gap:14px;justify-items:start;font-family:F-elite,"Courier New",monospace;rotate:-1.2deg;box-shadow:0 26px 60px -18px #000;--bt:#c4161c;--bi:#fff}
 .file::before{content:"";position:absolute;left:0;bottom:100%;margin-bottom:-1px;width:168px;height:24px;background:#efe3c8;clip-path:polygon(0 0,86% 0,100% 100%,0 100%)}
 .file .say{font-size:1.125rem;line-height:1.45}.file .visit{font-family:Archivo,sans-serif;border-radius:4px}
-.don .dial{position:absolute;z-index:3;right:var(--gut);bottom:clamp(18px,3vh,36px);width:min(30vw,380px);--th:#f7ae1c;--ring:#17130f}
-.don .shots{background:#f7ae1c;color:#17130f;display:grid;grid-template-columns:1.62fr 1fr;gap:clamp(18px,2.4vw,36px) clamp(18px,2.4vw,36px);padding:clamp(40px,5vw,80px) var(--gut)}
-.don .shots li:first-child{grid-row:span 2}
+.doctor .dial{position:absolute;z-index:3;right:var(--gut);bottom:clamp(18px,3vh,36px);width:min(30vw,380px);--th:#f7ae1c;--ring:#17130f}
+.doctor .shots{background:#f7ae1c;color:#17130f;display:grid;grid-template-columns:1.62fr 1fr;gap:clamp(18px,2.4vw,36px) clamp(18px,2.4vw,36px);padding:clamp(40px,5vw,80px) var(--gut)}
+.doctor .shots li:first-child{grid-row:span 2}
 
 /* Mehrab: the whole screen is the building */
 .mehrab .poster{color:#fdf6e6;padding-inline:0;--bt:#f0c873;--bi:#17130d;max-height:none;overflow:hidden}
@@ -218,32 +214,33 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
 
 /* scroll-tied entrances: only where the browser can do them off the main thread */
 @supports(animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
-  .happys h2{animation:sink linear both;animation-timeline:--hp;animation-range:entry 20% exit 60%}
-  .happys .poster{view-timeline:--hp}@keyframes sink{from{transform:translateY(-14%)}to{transform:translateY(26%)}}
+  .randys h2{animation:sink linear both;animation-timeline:--hp;animation-range:entry 20% exit 60%}
+  .randys .poster{view-timeline:--hp}@keyframes sink{from{transform:translateY(-14%)}to{transform:translateY(26%)}}
   .arch{animation:open linear both;animation-timeline:view();animation-range:entry 5% cover 46%}@keyframes open{from{transform:translateY(24%) scale(.72)}}
-  .shots li:not(.happys li,.mehrab li){animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}@keyframes up{from{transform:translateY(70px)}}
+  .shots li:not(.randys li,.mehrab li){animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 70%}@keyframes up{from{transform:translateY(70px)}}
 }}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
 
 @media(max-width:899px){
   .poster{height:auto;max-height:none;min-height:0;padding-bottom:36px}
-  .lt,.happys .lt,.don .lt,.sitara .lt,.jharoka .lt{position:relative;inset:auto;left:auto;top:auto;bottom:auto;width:auto;height:auto}
-  .happys .dial,.don .dial,.sitara .dial{position:relative;inset:auto;right:auto;top:auto;bottom:auto;width:auto;margin-top:22px}
-  .happys h2{font-size:20.4vw;top:calc(var(--hdr) + 18px)}
-  .happys .stage{position:relative;left:auto;translate:none;top:auto;height:auto;width:80%;margin:21vw auto max(44px,10vw)}
-  .happys .shots,.jharoka .shots,.don .shots,.mehrab .shots,.sitara .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);gap:16px;padding-inline:var(--gut);align-items:start;scrollbar-width:none}
+  .lt,.randys .lt,.doctor .lt,.sitara .lt,.jharoka .lt{position:relative;inset:auto;left:auto;top:auto;bottom:auto;width:auto;height:auto}
+  .randys .dial,.doctor .dial,.sitara .dial{position:relative;inset:auto;right:auto;top:auto;bottom:auto;width:auto;margin-top:22px}
+  .randys .poster{background:radial-gradient(ellipse 85% 34% at 50% 30%,#f5333a,#d81920 78%)}
+  .randys h2{font-size:32.4vw;top:calc(var(--hdr) + 2px)}
+  .randys .stage{position:relative;left:auto;translate:none;top:auto;height:auto;width:94%;margin:6vw auto 26px}
+  .randys .shots,.jharoka .shots,.doctor .shots,.mehrab .shots,.sitara .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);gap:16px;padding-inline:var(--gut);align-items:start;scrollbar-width:none}
   .shots::-webkit-scrollbar{display:none}
-  .shots li,.happys .shots li:nth-child(n){flex:0 0 82%;scroll-snap-align:start;margin-top:0}
+  .shots li,.randys .shots li:nth-child(n){flex:0 0 82%;scroll-snap-align:start;margin-top:0}
   .shots .pass{flex-basis:70%;align-self:stretch;align-content:center}
   .mehrab .shots{gap:1px;padding-inline:0;scroll-padding-inline:0}
   .jharoka .poster{display:flex;flex-direction:column;gap:22px}
   .jharoka h2{left:var(--gut);top:calc(var(--hdr) + 10px);font-size:27vw}
   .arch{order:0;width:100%;height:auto;aspect-ratio:1/1.16;margin:30vw 0 0;align-self:auto}
   .jharoka .lt{order:2}.jharoka .dial{order:1;align-self:stretch}.arch .ur{font-size:15vw}
-  .don .poster{display:flex;flex-direction:column}
-  .don .poster::after{background:linear-gradient(0deg,#17130f 52%,#17130fd9 60%,#17130f00 74%)}
-  .don .stage{position:absolute;width:100%;height:112vw;top:var(--hdr);right:0}.don .stage>*{object-position:30% 50%}
-  .don .lt{padding-top:92vw;gap:44px;justify-content:start}.don h2{font-size:15.6vw}.don .dial{order:2}
+  .doctor .poster{display:flex;flex-direction:column}
+  .doctor .poster::after{background:radial-gradient(ellipse 75% 28% at 50% 24%,#6b4410,#17130f00)}
+  .doctor .stage{position:relative;right:auto;top:auto;width:82%;height:auto;margin:-4vw auto 0}
+  .doctor .lt{gap:44px;justify-content:start;order:3;margin-top:34px}.doctor h2{font-size:15.2vw}.doctor .dial{order:2}
   .mehrab .poster{height:100svh;min-height:680px}
   .mehrab .lt{position:absolute;left:var(--gut);right:var(--gut);top:calc(var(--hdr) + 14px);width:auto;gap:12px}.mehrab h2{font-size:23vw}
   .mehrab .poster::after{background:linear-gradient(180deg,#0c0f1ae6,#0c0f1a99 40%,#0c0f1a00 62%),linear-gradient(0deg,#0c0f1af2,#0c0f1a00 30%)}
@@ -262,7 +259,7 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
 <header class="hdr">
   <a class="me" href="#top">Abdullah Khan</a>
   <nav aria-label="Main">
-    <a href="#jharoka">Jharoka</a><a href="#don">Don of Burgers</a><a href="#mehrab">Mehrab</a><a href="#sitara">Sitara</a><a href="#happys">Happy’s</a><a class="keep" href="#contact">Contact</a>
+    <a href="#jharoka">Jharoka</a><a href="#doctor">Doctor of Burgers</a><a href="#mehrab">Mehrab</a><a href="#sitara">Sitara</a><a href="#randys">Randy’s</a><a class="keep" href="#contact">Contact</a>
   </nav>
 </header>
 
@@ -270,15 +267,15 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
 <section class="hero" id="top" data-sec>
   <div class="top">
     <h1><span class="vh">Websites that don’t look like each other.</span><span class="a" aria-hidden="true">Websites that don’t</span>
-      <span class="b" aria-hidden="true"><i class="jharoka on">look like each other.</i><i class="don">look like each other.</i><i class="mehrab">look like each other.</i><i class="sitara">look like each other.</i><i class="happys">look like each other.</i></span></h1>
+      <span class="b" aria-hidden="true"><i class="jharoka on">look like each other.</i><i class="doctor">look like each other.</i><i class="mehrab">look like each other.</i><i class="sitara">look like each other.</i><i class="randys">look like each other.</i></span></h1>
     <p class="lede"><b>I’m Abdullah Khan, a web designer.</b> Here are five sites, each built around one thing you can move. Try them.</p>
   </div>
   <div class="bars">
     <a class="bar jharoka on" href="#jharoka" style="--i:0"><span class="nm" aria-hidden="true">Jharoka</span><span class="film"><video data-src="assets/film/jharoka.mp4" poster="assets/film/jharoka.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Jharoka</span></a>
-    <a class="bar don" href="#don" style="--i:1"><span class="nm" aria-hidden="true">Don of Burgers</span><span class="film"><video data-src="assets/film/don.mp4" poster="assets/film/don.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Don of Burgers</span></a>
+    <a class="bar doctor" href="#doctor" style="--i:1"><span class="nm" aria-hidden="true">Doctor of Burgers</span><span class="film"><video data-src="assets/film/doctor.mp4" poster="assets/film/doctor.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Doctor of Burgers</span></a>
     <a class="bar mehrab" href="#mehrab" style="--i:2"><span class="nm" aria-hidden="true">Mehrab</span><span class="film"><video data-src="assets/film/mehrab.mp4" poster="assets/film/mehrab.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Mehrab</span></a>
     <a class="bar sitara" href="#sitara" style="--i:3"><span class="nm" aria-hidden="true">SITARA</span><span class="film"><video data-src="assets/film/sitara.mp4" poster="assets/film/sitara.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Sitara</span></a>
-    <a class="bar happys" href="#happys" style="--i:4"><span class="nm" aria-hidden="true">HAPPY’S</span><span class="film"><video data-src="assets/film/happys.mp4" poster="assets/film/happys.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Happy’s</span></a>
+    <a class="bar randys" href="#randys" style="--i:4"><span class="nm" aria-hidden="true">RANDY’S</span><span class="film"><video data-src="assets/film/randys.mp4" poster="assets/film/randys.webp" muted loop playsinline preload="none" tabindex="-1" aria-hidden="true"></video></span><span class="go">See Randy’s</span></a>
     <button class="pp" type="button" aria-label="Pause the film"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 1h4v16H3zM11 1h4v16h-4z"/></svg></button>
   </div>
 </section>
@@ -303,23 +300,23 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
   </ul>
 </section>
 
-<section class="world don" id="don" data-sec data-hb="#17130f" data-hi="#f7ae1c" aria-labelledby="h-don">
+<section class="world doctor" id="doctor" data-sec data-hb="#17130f" data-hi="#f7ae1c" aria-labelledby="h-doctor">
   <div class="poster">
-    <div class="stage" data-seq="don" data-n="30" data-rest="16"><img src="assets/seq/don/16.webp" width="678" height="1329" alt="Close view of a glossy sesame burger from the Don of Burgers site" loading="lazy"><canvas width="678" height="1329" aria-hidden="true"></canvas></div>
+    <div class="stage" data-seq="doctor" data-n="36" data-rest="35"><img src="assets/seq/doctor/35.webp" width="716" height="894" alt="The Chief Surgeon, a tall double beef burger from the Doctor of Burgers site" loading="lazy"><canvas width="716" height="894" aria-hidden="true"></canvas></div>
     <div class="lt">
-      <h2 id="h-don"><span>Don of</span> <span>Burgers</span></h2>
+      <h2 id="h-doctor"><span>Doctor of</span> <span>Burgers</span></h2>
       <div class="file">
-        <p class="kind">Burger house, Gujrat. Concept demo.</p>
-        <p class="say">A crime family on a menu. Every burger has an alias, a mugshot and a file you can open.</p>
-        <a class="visit" href="https://writemerap-arch.github.io/don-of-burgers-demo/don-of-burgers/">Visit Don of Burgers <svg aria-hidden="true"><use href="#ne"/></svg></a>
+        <p class="kind">Burger house. Concept demo.</p>
+        <p class="say">The menu is the staff of a burger ward. Every burger has a name, a photo and a file you can open.</p>
+        <a class="visit" href="https://writemerap-arch.github.io/don-of-burgers-demo/don-of-burgers/">Visit Doctor of Burgers <svg aria-hidden="true"><use href="#ne"/></svg></a>
       </div>
     </div>
-    <div class="dial"><label for="dial-don"><span>Turn the suspect</span></label><input type="range" id="dial-don" min="0" max="1000" step="1" data-says="Start of the turn|A quarter of the way|Halfway round|Three quarters|End of the turn"></div>
+    <div class="dial"><label for="dial-doctor"><span>Build the burger <output id="out-doctor" for="dial-doctor"></output></span></label><input type="range" id="dial-doctor" min="0" max="1000" step="1" data-says="The base|The base|The base|The base|Bun and house sauce|Bun and house sauce|Bun and house sauce|Bun and house sauce|Bun and house sauce|Bun and house sauce|Tomato, then beef|Tomato, then beef|Tomato, then beef|Tomato, then beef|Tomato, then beef|Tomato, then beef|Crispy onion ring|Crispy onion ring|Crispy onion ring|Crispy onion ring|Crispy onion ring|Crispy onion ring|Crispy onion ring|Crispy onion ring|Double beef, double cheese|Double beef, double cheese|Double beef, double cheese|Nacho crunch|Nacho crunch|Nacho crunch|Nacho crunch|Golden bun|Golden bun|Golden bun|Golden bun|Golden bun"></div>
   </div>
   <ul class="shots">
-    <li><img src="assets/img/don-apart.webp" width="1200" height="750" alt="Don of Burgers: the Godfather burger separated into labelled layers" loading="lazy"><p>The Godfather lifts apart layer by layer, and you can drag it round.</p></li>
-    <li><img src="assets/img/don-file.webp" width="1200" height="750" alt="Don of Burgers: the Godfather’s photo and case file" loading="lazy"><p>Six burgers, six case files.</p></li>
-    <li><img src="assets/img/don-menu.webp" width="1200" height="750" alt="Don of Burgers: burger menu cards with prices" loading="lazy"><p>A full menu you can order from.</p></li>
+    <li><img src="assets/img/doctor-apart.webp" width="1200" height="750" alt="Doctor of Burgers: the Chief Surgeon burger separated into labelled layers" loading="lazy"><p>The Chief Surgeon lifts apart layer by layer, and you can drag it round.</p></li>
+    <li><img src="assets/img/doctor-staff.webp" width="1200" height="750" alt="Doctor of Burgers: the Chief Surgeon’s photo and staff file" loading="lazy"><p>Six burgers, six staff files.</p></li>
+    <li><img src="assets/img/doctor-menu.webp" width="1200" height="750" alt="Doctor of Burgers: burger menu cards with prices" loading="lazy"><p>A full menu you can order from.</p></li>
   </ul>
 </section>
 
@@ -360,21 +357,21 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
   </ul>
 </section>
 
-<section class="world happys" id="happys" data-sec data-hb="#fcd403" data-hi="#17120a" aria-labelledby="h-happys">
+<section class="world randys" id="randys" data-sec data-hb="#d81920" data-hi="#fff" aria-labelledby="h-randys">
   <div class="poster">
-    <h2 id="h-happys">HAPPY’S</h2>
-    <div class="stage pile" role="img" aria-label="A pile of taped polaroids: Fillet, Zinger, Chicken Strips and the Delicious Burger Deal"><span class="pol" style="--n:0"><img src="assets/seq/happys/0.webp" width="920" height="824" alt="" draggable="false"></span><span class="pol" style="--n:1"><img src="assets/seq/happys/1.webp" width="920" height="824" alt="" draggable="false"></span><span class="pol" style="--n:2"><img src="assets/seq/happys/2.webp" width="920" height="824" alt="" draggable="false"></span><span class="pol" style="--n:3"><img src="assets/seq/happys/3.webp" width="920" height="824" alt="" draggable="false"></span></div>
+    <h2 id="h-randys">RANDY’S</h2>
+    <div class="stage" data-seq="randys" data-n="30" data-rest="29"><img src="assets/seq/randys/29.webp" width="855" height="858" alt="Randy’s fillet burger pulled apart: sesame bun, crispy chicken, lettuce and base" loading="lazy"><canvas width="855" height="858" aria-hidden="true"></canvas></div>
     <div class="lt">
-      <p class="kind">Burgers and wraps, Gujrat. Concept demo.</p>
-      <p class="say">A loud, fast menu site. Favourites turn over like polaroids as you scroll, then you build your own burger and watch the ticket add up.</p>
-      <a class="visit" href="https://writemerap-arch.github.io/happyspk/happys/">Visit Happy’s <svg aria-hidden="true"><use href="#ne"/></svg></a>
+      <p class="kind">Burgers and wraps. Concept demo.</p>
+      <p class="say">A loud, fast menu site. The fillet burger comes apart as you scroll, then you build your own and watch the ticket add up.</p>
+      <a class="visit" href="https://writemerap-arch.github.io/happyspk/randys/">Visit Randy’s <svg aria-hidden="true"><use href="#ne"/></svg></a>
     </div>
-    <div class="dial"><label for="dial-happys"><span>Flick through the favourites <output id="out-happys" for="dial-happys"></output></span></label><input type="range" id="dial-happys" min="0" max="1000" step="1" data-says="Fillet|Zinger|Chicken Strips|Burger Deal"></div>
+    <div class="dial"><label for="dial-randys"><span>Pull it apart</span></label><input type="range" id="dial-randys" min="0" max="1000" step="1" data-says="The whole burger|Lid off|Coming apart|Every layer"></div>
   </div>
   <ul class="shots">
-    <li><img src="assets/img/happys-home.webp" width="1200" height="750" alt="Happy’s home page: burgers and wraps headline beside a large fillet burger" loading="lazy"><p>One tap to order or call, from the first screen.</p></li>
-    <li><img src="assets/img/happys-menu.webp" width="1200" height="750" alt="Happy’s menu page with three deals and category tabs" loading="lazy"><p>Deals up top, then the full menu under tabs that stay in reach.</p></li>
-    <li><img src="assets/img/happys-builder.webp" width="1200" height="750" alt="Happy’s build-your-own burger with sauces, extras and an order ticket" loading="lazy"><p>Add a sauce or an extra, and the order ticket keeps the total.</p></li>
+    <li><img src="assets/img/randys-home.webp" width="1200" height="750" alt="Randy’s home page: burgers and wraps headline above a large fillet burger on red" loading="lazy"><p>One burger, one price and two buttons on the first screen.</p></li>
+    <li><img src="assets/img/randys-menu.webp" width="1200" height="750" alt="Randy’s menu page with burger and wrap cards" loading="lazy"><p>The whole menu on one page, always one tap away.</p></li>
+    <li><img src="assets/img/randys-builder.webp" width="1200" height="750" alt="Randy’s build-your-own burger with sauces, extras and an order ticket" loading="lazy"><p>Add a sauce or an extra, and the order ticket keeps the total.</p></li>
   </ul>
 </section>
 
@@ -384,10 +381,10 @@ h1 .happys{--k:.0865}h1 .jharoka{--k:.14}h1 .don{--k:.075}h1 .mehrab{--k:.1015}h
     <p class="sub">Most customers will meet these sites on a phone, so each one is designed for it. Pick a site and use it.</p>
     <fieldset class="pick"><legend class="vh">Choose a website</legend>
       <label class="jharoka"><input type="radio" name="p" value="jharoka" data-nm="Jharoka" data-path="jharokadesign/" checked><span>Jharoka</span></label>
-      <label class="don"><input type="radio" name="p" value="don" data-nm="Don of Burgers" data-path="don-of-burgers-demo/don-of-burgers/"><span>Don of Burgers</span></label>
+      <label class="doctor"><input type="radio" name="p" value="doctor" data-nm="Doctor of Burgers" data-path="don-of-burgers-demo/don-of-burgers/"><span>Doctor of Burgers</span></label>
       <label class="mehrab"><input type="radio" name="p" value="mehrab" data-nm="Mehrab" data-path="architect-mehrab-demo/"><span>Mehrab</span></label>
       <label class="sitara"><input type="radio" name="p" value="sitara" data-nm="Sitara" data-path="sitara-demo-consultants/"><span>Sitara</span></label>
-      <label class="happys"><input type="radio" name="p" value="happys" data-nm="Happy’s" data-path="happyspk/happys/"><span>Happy’s</span></label>
+      <label class="randys"><input type="radio" name="p" value="randys" data-nm="Randy’s" data-path="happyspk/randys/"><span>Randy’s</span></label>
     </fieldset>
   </div>
   <div class="phone"><div class="scr"><img src="assets/img/jharoka-phone.webp" width="585" height="1266" alt="Jharoka website on a phone" loading="lazy"><a class="run" href="https://writemerap-arch.github.io/jharokadesign/">Open the live site</a></div></div>
@@ -461,26 +458,6 @@ $$('.stage[data-seq]').forEach(st=>{
   const loadIO=new IntersectionObserver(([e])=>{if(e.isIntersecting){loadIO.disconnect();load()}},{rootMargin:'90% 0px'});loadIO.observe(st);
   const seeIO=new IntersectionObserver(([e])=>{if(e.isIntersecting){inView=true;seeIO.disconnect();if(ready)demo()}},{threshold:.45});seeIO.observe(st);
 });
-
-/* the polaroid pile: the slider or a drag throws the top one off */
-{const pile=$('.pile'),ps=$$('.pol',pile),inp=$('#dial-happys'),out=$('#out-happys'),says=inp.dataset.says.split('|'),rest=[[0,0,-5],[5,3,4],[-6,5,-10],[9,7,11]];
-let pos=0,want=0,raf=0,touched=false,sx=null,sp=0,far=190;
-const reach=()=>{far=(innerWidth/2/pile.clientWidth+.75)*100;lay()};
-const lay=()=>{ps.forEach((p,i)=>{const k=Math.max(0,Math.min(1,pos-i)),[x,y,r]=rest[i],up=Math.max(0,Math.min(1,pos-i+1));
-  /* a card settles square as it reaches the top, then leaves to alternate sides */
-  const s=i%2?1:-1,sq=1-.55*up,go=i===ps.length-1?0:k;
-  p.style.setProperty('--tx',x*sq+s*go*go*far);p.style.setProperty('--ty',y*sq-Math.min(1,go*2.2)*62);p.style.setProperty('--r',r*sq+s*go*34)});
-  const t=says[Math.round(pos)];if(out.textContent!==t){out.textContent=t;inp.setAttribute('aria-valuetext',t)}};
-const tick=()=>{raf=0;const d=want-pos;pos=Math.abs(d)<.004||calm.matches?want:pos+d*.16;lay();if(pos!==want)raf=requestAnimationFrame(tick)};
-const to=(v,mv)=>{want=Math.max(0,Math.min(3,v));if(mv)inp.value=want/3*1000;if(!raf)raf=requestAnimationFrame(tick)};
-inp.value=0;reach();const pileRO=new ResizeObserver(reach);pileRO.observe(document.documentElement);
-inp.addEventListener('input',()=>{touched=true;to(inp.value/1000*3)});
-inp.addEventListener('change',()=>to(Math.round(want),true));
-inp.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowUp:1,ArrowLeft:-1,ArrowDown:-1}[e.key];if(d){e.preventDefault();touched=true;to(Math.round(want)+d,true)}});
-pile.addEventListener('pointerdown',e=>{sx=e.clientX;sp=want;pile.setPointerCapture(e.pointerId)});
-pile.addEventListener('pointermove',e=>{if(sx!==null){touched=true;to(sp+(sx-e.clientX)/pile.clientWidth*1.4,true)}});
-['pointerup','pointercancel'].forEach(k=>pile.addEventListener(k,e=>{if(sx===null)return;const tap=Math.abs(e.clientX-sx)<5&&k==='pointerup';sx=null;touched=true;to(tap?(Math.round(want)+1)%4:Math.round(want),true)}));
-const io=new IntersectionObserver(([e])=>{if(e.isIntersecting){io.disconnect();if(!touched&&!calm.matches)setTimeout(()=>{if(!touched)to(1,true)},500)}},{threshold:.6});io.observe(pile)}
 
 /* screenshot rows scroll sideways on small screens, so the keyboard must reach them */
 const rows=()=>$$('.shots').forEach(u=>{u.tabIndex=small.matches?0:-1;u.setAttribute('aria-label',$('h2',u.parentElement).textContent.trim()+' screenshots')});
